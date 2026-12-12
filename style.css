@@ -1,0 +1,18 @@
+h2{
+    text-align: center;
+    color: chocolate;
+}
+p{
+    text-align: center;
+}
+#about{
+    text-align: center;
+    text-decoration: underline;
+}
+body{
+    background-color: rgb(132, 216, 132);
+}
+a{
+    text-decoration-color: aquamarine;
+    color: rgb(193, 65, 65);
+}
